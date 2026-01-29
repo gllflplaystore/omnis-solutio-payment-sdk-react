@@ -1,0 +1,30 @@
+{
+  "name": "omnis-solutio-payment-sdk-react",
+  "version": "1.0.6",
+  "description": "Omnis Solutio React Payment SDK",
+  "type": "module",
+  "main": "dist/omnis-solutio-payment-sdk-react.umd.js",
+  "module": "dist/omnis-solutio-payment-sdk-react.es.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/omnis-solutio-payment-sdk-react.es.js",
+      "require": "./dist/omnis-solutio-payment-sdk-react.umd.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "scripts": {
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite-plugin-dts": "^4.5.4"
+  }
+}
